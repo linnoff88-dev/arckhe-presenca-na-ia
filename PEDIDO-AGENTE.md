@@ -3,7 +3,7 @@
 Abra o Claude Code ou o Codex numa pasta vazia e cole:
 
 ```
-Leia o kit https://github.com/linnoff88-dev/presenca-na-ia (clone se precisar) e o kit irmêo
+Leia o kit https://github.com/linnoff88-dev/arckhe-presenca-na-ia (clone se precisar) e o kit irmêo
 https://github.com/linnoff88-dev/empresa-no-chatgpt. Quero oferecer o serviço Presença na IA para a empresa
 que eu vou te descrever. Faça, nesta ordem, e me mostre cada resultado antes de seguir:
 1. Copie kit/exemplo-empresa.json para kit/cliente.json e preencha com os dados que eu te passar (pergunte o que faltar).

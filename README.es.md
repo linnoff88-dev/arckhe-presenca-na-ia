@@ -1,6 +1,6 @@
 # Presencia en la IA
 
-[![Presencia en la IA](guia/assets/banner-es.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/es/)
+[![Presencia en la IA](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-presenca-na-ia/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -12,11 +12,11 @@ Las empresas pagarán por aparecer en ChatGPT. El cliente pregunta a la IA quié
 
 ## 📖 Guía de uso
 
-Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe-/guia/es/**
+Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe-presenca-na-ia/guia/es/**
 
 ## Kit hermano: el registro paso a paso
 
-El paso a paso del registro en el Centro de Negocios, con las pantallas reales de nuestro caso (linnoff88-dev) y un agente que hace el registro en el navegador, está en **[linnoff88-dev/empresa-no-chatgpt](https://github.com/linnoff88-dev/empresa-no-chatgpt)** ([guía](https://linnoff88-dev.github.io/arckhe-/guia/es/)). Este repositorio es la capa de **servicio**: cómo diagnosticar, vender, entregar y hacer el seguimiento para otras empresas.
+El paso a paso del registro en el Centro de Negocios, con las pantallas reales de nuestro caso (linnoff88-dev) y un agente que hace el registro en el navegador, está en **[linnoff88-dev/empresa-no-chatgpt](https://github.com/linnoff88-dev/empresa-no-chatgpt)** ([guía](https://linnoff88-dev.github.io/arckhe-presenca-na-ia/guia/es/)). Este repositorio es la capa de **servicio**: cómo diagnosticar, vender, entregar y hacer el seguimiento para otras empresas.
 
 ## Basado en
 
@@ -45,7 +45,7 @@ Consulta [`PEDIDO-AGENTE.md`](PEDIDO-AGENTE.md) (en portugués). Lee los dos kit
 Requisitos previos: Python 3.10+ (solo biblioteca estándar). No se llama a ninguna API: las preguntas se hacen manualmente en las IA.
 
 ```bash
-git clone https://github.com/linnoff88-dev/presenca-na-ia && cd presenca-na-ia
+git clone https://github.com/linnoff88-dev/arckhe-presenca-na-ia && cd presenca-na-ia
 python3 kit/diagnostico.py perguntas kit/exemplo-empresa.json
 python3 kit/diagnostico.py relatorio kit/exemplo-empresa.json kit/exemplo-respostas-antes.json --saida antes.md
 python3 kit/diagnostico.py relatorio kit/exemplo-empresa.json kit/exemplo-respostas-depois.json --saida depois.md
