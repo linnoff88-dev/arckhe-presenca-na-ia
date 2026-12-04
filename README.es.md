@@ -1,6 +1,6 @@
 # Presencia en la IA
 
-[![Presencia en la IA](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-presenca-na-ia/guia/es/)
+[![Presencia en la IA](https://linnoff88-dev.github.io/arckhe-presenca-na-ia/guia/)](https://linnoff88-dev.github.io/arckhe-presenca-na-ia/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -16,7 +16,7 @@ Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe
 
 ## Kit hermano: el registro paso a paso
 
-El paso a paso del registro en el Centro de Negocios, con las pantallas reales de nuestro caso (linnoff88-dev) y un agente que hace el registro en el navegador, está en **[linnoff88-dev/empresa-no-chatgpt](https://github.com/linnoff88-dev/empresa-no-chatgpt)** ([guía](https://linnoff88-dev.github.io/arckhe-presenca-na-ia/guia/es/)). Este repositorio es la capa de **servicio**: cómo diagnosticar, vender, entregar y hacer el seguimiento para otras empresas.
+El paso a paso del registro en el Centro de Negocios, con las pantallas reales de nuestro caso (linnoff88-dev) y un agente que hace el registro en el navegador, está en **[linnoff88-dev/empresa-no-chatgpt](https://github.com/linnoff88-dev/arckhe-empresa-no-chatgpt)** ([guía](https://linnoff88-dev.github.io/arckhe-presenca-na-ia/guia/es/)). Este repositorio es la capa de **servicio**: cómo diagnosticar, vender, entregar y hacer el seguimiento para otras empresas.
 
 ## Basado en
 
@@ -70,7 +70,7 @@ python3 -m unittest discover -s tests
 | 4 | Diagnóstico | `python3 kit/diagnostico.py relatorio <empresa.json> <respostas.json> --saida antes.md` | ⚙️ |
 | 5 | Propuesta | completar `kit/4-proposta.md` con el diagnóstico | 🧠 |
 | 6 | Lista de verificación | pedirle al cliente lo que aparece en `kit/3-checklist-cliente.md` | 🧠 + 👤 |
-| 7 | Registro y verificación | seguir [empresa-no-chatgpt](https://github.com/linnoff88-dev/empresa-no-chatgpt) (TXT en el DNS; identidad verificada por el dueño) | 🧠 + 👤 |
+| 7 | Registro y verificación | seguir [empresa-no-chatgpt](https://github.com/linnoff88-dev/arckhe-empresa-no-chatgpt) (TXT en el DNS; identidad verificada por el dueño) | 🧠 + 👤 |
 | 8 | Después | repetir los pasos 3–4 con `--saida depois.md` y mostrárselo al cliente | ⚙️ |
 | 9 | Cada mes | pasos 3–4 + panel del Centro → `kit/5-relatorio-mensal.md` | 🧠 |
 

@@ -16,7 +16,7 @@ Guia completo (landing + passo a passo): **https://linnoff88-dev.github.io/arckh
 
 ## Kit irmão: o cadastro passo a passo
 
-O passo a passo do cadastro na Central de Negócios, com as telas reais do nosso caso (ARCKHÉ AITDS) e um agente que faz o cadastro no navegador, está no **[linnoff88-dev/empresa-no-chatgpt](https://github.com/linnoff88-dev/empresa-no-chatgpt)** ([guia](https://linnoff88-dev.github.io/arckhe-presenca-na-ia/guia/)). Este repo é a camada de **serviço**: como diagnosticar, vender, entregar e acompanhar isso para outras empresas.
+O passo a passo do cadastro na Central de Negócios, com as telas reais do nosso caso (ARCKHÉ AITDS) e um agente que faz o cadastro no navegador, está no **[linnoff88-dev/empresa-no-chatgpt](https://github.com/linnoff88-dev/arckhe-empresa-no-chatgpt)** ([guia](https://linnoff88-dev.github.io/arckhe-presenca-na-ia/guia/)). Este repo é a camada de **serviço**: como diagnosticar, vender, entregar e acompanhar isso para outras empresas.
 
 ## Baseado em
 
@@ -37,7 +37,7 @@ Ver [`PEDIDO-AGENTE.md`](PEDIDO-AGENTE.md). Ele lê os dois kits, monta o diagn�
 | [`kit/4-proposta.md`](kit/4-proposta.md) | modelo de proposta |
 | [`kit/5-relatorio-mensal.md`](kit/5-relatorio-mensal.md) | modelo do relatório de todo mês |
 | [`kit/diagnostico.py`](kit/diagnostico.py) | gera as perguntas e marca as respostas (nota 0–100) |
-| [`kit/medir.py`](kit/medir.py) | faz as perguntas sozinho (assinatura ou OpenRouter), guarda o histórico, mostra a curva e os alertas; soma as visitas vindas das IAs |
+| [`https://linnoff88-dev.github.io/arckhe-presenca-na-ia/`](https://linnoff88-dev.github.io/arckhe-presenca-na-ia/) | faz as perguntas sozinho (assinatura ou OpenRouter), guarda o histórico, mostra a curva e os alertas; soma as visitas vindas das IAs |
 
 ---
 
@@ -62,16 +62,16 @@ python3 -m unittest discover -s tests
 
 ## Medir sem perguntar à mão
 
-O cliente paga a mensalidade pela curva, não pela foto de um dia. O `kit/medir.py` junta três medidas:
+O cliente paga a mensalidade pela curva, não pela foto de um dia. O `https://linnoff88-dev.github.io/arckhe-presenca-na-ia/` junta três medidas:
 
-1. **Visitas vindas das IAs** (dado real): exporte do Analytics o CSV de "Origem da sessão" + "Sessões" do mês e rode `python3 kit/medir.py visitas origens.csv`. Ele soma ChatGPT (`chatgpt.com`), Perplexity, Gemini, Copilot, Claude, Meta AI, Grok e DeepSeek. Exemplo: `kit/exemplo-origens.csv`.
+1. **Visitas vindas das IAs** (dado real): exporte do Analytics o CSV de "Origem da sessão" + "Sessões" do mês e rode `python3 https://linnoff88-dev.github.io/arckhe-presenca-na-ia/ visitas origens.csv`. Ele soma ChatGPT (`chatgpt.com`), Perplexity, Gemini, Copilot, Claude, Meta AI, Grok e DeepSeek. Exemplo: `kit/exemplo-origens.csv`.
 2. **Painel da Central de Negócios**: menções e cliques, copiados à mão para o `kit/5-relatorio-mensal.md`.
 3. **As perguntas, feitas sozinhas**: as 4 perguntas do diagnóstico, `--vezes` vezes cada (padrão 3, porque a resposta muda), com a mesma nota do `diagnostico.py`.
 
 ```bash
-python3 kit/medir.py rodar kit/cliente.json --ias claude,codex,gemini --vezes 3   # toda semana
-python3 kit/medir.py relatorio kit/cliente.json --saida mes.md                     # sai 1 se houver alerta
-python3 kit/medir.py rodar kit/exemplo-empresa.json --ias claude,codex --vezes 1 \
+python3 https://linnoff88-dev.github.io/arckhe-presenca-na-ia/ rodar kit/cliente.json --ias claude,codex,gemini --vezes 3   # toda semana
+python3 https://linnoff88-dev.github.io/arckhe-presenca-na-ia/ relatorio kit/cliente.json --saida mes.md                     # sai 1 se houver alerta
+python3 https://linnoff88-dev.github.io/arckhe-presenca-na-ia/ rodar kit/exemplo-empresa.json --ias claude,codex --vezes 1 \
   --simular kit/exemplo-simulado.json --pasta /tmp/teste                            # testar sem IA nenhuma
 ```
 
@@ -94,7 +94,7 @@ python3 kit/medir.py rodar kit/exemplo-empresa.json --ias claude,codex --vezes 1
 PATH=/usr/local/bin:/usr/bin:/bin:/home/VOCE/.local/bin:/home/VOCE/.npm-global/bin
 MEDIR_CODEX_HOME=/home/VOCE/.codex-medir
 MAILTO=voce@exemplo.com
-0 7 * * 1 cd /home/VOCE/presenca-na-ia && mkdir -p relatorios && python3 kit/medir.py rodar kit/cliente.json >/dev/null 2>&1; python3 kit/medir.py relatorio kit/cliente.json --saida relatorios/$(date +\%F).md >/dev/null || echo "Presença na IA: alerta ou falha, veja relatorios/"
+0 7 * * 1 cd /home/VOCE/presenca-na-ia && mkdir -p relatorios && python3 https://linnoff88-dev.github.io/arckhe-presenca-na-ia/ rodar kit/cliente.json >/dev/null 2>&1; python3 https://linnoff88-dev.github.io/arckhe-presenca-na-ia/ relatorio kit/cliente.json --saida relatorios/$(date +\%F).md >/dev/null || echo "Presença na IA: alerta ou falha, veja relatorios/"
 ```
 
   Cada semana fica num arquivo `relatorios/AAAA-MM-DD.md`. O cron só escreve alguma coisa quando há alerta ou quando uma IA não respondeu, e o `MAILTO` manda isso para o seu e-mail. Isso só funciona se a máquina tiver servidor de e-mail configurado, o que computador pessoal e VPS comum quase nunca têm. Sem ele, abra o relatório toda segunda ou peça ao Claude Code para trocar o `echo` por uma mensagem no Telegram. Sem login de medição do Codex, apague a linha `MEDIR_CODEX_HOME`. Para medir também pelo OpenRouter, acrescente a linha `OPENROUTER_API_KEY=sua-chave` e passe `--ias claude,codex,gemini,openrouter:perplexity/sonar,...` no `rodar`. O cron existe no Linux e no macOS; no Windows, use o WSL (o Linux dentro do Windows). Confira na primeira segunda-feira se o arquivo apareceu.
@@ -113,9 +113,9 @@ MAILTO=voce@exemplo.com
 | 4 | Diagnóstico | `python3 kit/diagnostico.py relatorio <empresa.json> <respostas.json> --saida antes.md` | ⚙️ |
 | 5 | Proposta | preencher `kit/4-proposta.md` com o diagnóstico | 🧠 |
 | 6 | Checklist | pedir ao cliente o que está em `kit/3-checklist-cliente.md` | 🧠 + 👤 |
-| 7 | Cadastro e verificação | seguir o [empresa-no-chatgpt](https://github.com/linnoff88-dev/empresa-no-chatgpt) (TXT no DNS; identidade pelo dono) | 🧠 + 👤 |
+| 7 | Cadastro e verificação | seguir o [empresa-no-chatgpt](https://github.com/linnoff88-dev/arckhe-empresa-no-chatgpt) (TXT no DNS; identidade pelo dono) | 🧠 + 👤 |
 | 8 | Depois | refazer os passos 3–4 com `--saida depois.md` e mostrar ao cliente | ⚙️ |
-| 9 | Toda semana | `python3 kit/medir.py rodar <empresa.json>` (pelo cron); no fim do mês `medir.py relatorio` + `medir.py visitas` + painel da Central → `kit/5-relatorio-mensal.md` | ⚙️ + 🧠 |
+| 9 | Toda semana | `python3 https://linnoff88-dev.github.io/arckhe-presenca-na-ia/ rodar <empresa.json>` (pelo cron); no fim do mês `medir.py relatorio` + `medir.py visitas` + painel da Central → `kit/5-relatorio-mensal.md` | ⚙️ + 🧠 |
 
 ## Licença
 

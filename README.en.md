@@ -1,6 +1,6 @@
 # AI Presence
 
-[![AI Presence](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-presenca-na-ia/guia/en/)
+[![AI Presence](https://linnoff88-dev.github.io/arckhe-presenca-na-ia/guia/)](https://linnoff88-dev.github.io/arckhe-presenca-na-ia/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -16,7 +16,7 @@ Full guide (landing page + step-by-step instructions): **https://linnoff88-dev.g
 
 ## Companion kit: step-by-step registration
 
-The step-by-step guide to registering with the Business Directory, using real screens from our case (linnoff88-dev) and an agent that handles registration in the browser, is in **[linnoff88-dev/empresa-no-chatgpt](https://github.com/linnoff88-dev/empresa-no-chatgpt)** ([guide](https://linnoff88-dev.github.io/arckhe-presenca-na-ia/guia/en/)). This repo is the **service** layer: how to diagnose, sell, deliver, and monitor this service for other businesses.
+The step-by-step guide to registering with the Business Directory, using real screens from our case (linnoff88-dev) and an agent that handles registration in the browser, is in **[linnoff88-dev/empresa-no-chatgpt](https://github.com/linnoff88-dev/arckhe-empresa-no-chatgpt)** ([guide](https://linnoff88-dev.github.io/arckhe-presenca-na-ia/guia/en/)). This repo is the **service** layer: how to diagnose, sell, deliver, and monitor this service for other businesses.
 
 ## Based on
 
@@ -70,7 +70,7 @@ python3 -m unittest discover -s tests
 | 4 | Diagnosis | `python3 kit/diagnostico.py relatorio <empresa.json> <respostas.json> --saida antes.md` | ⚙️ |
 | 5 | Proposal | fill in `kit/4-proposta.md` with the diagnosis | 🧠 |
 | 6 | Checklist | ask the client for the items in `kit/3-checklist-cliente.md` | 🧠 + 👤 |
-| 7 | Registration and verification | follow [empresa-no-chatgpt](https://github.com/linnoff88-dev/empresa-no-chatgpt) (TXT in DNS; identity verification by the owner) | 🧠 + 👤 |
+| 7 | Registration and verification | follow [empresa-no-chatgpt](https://github.com/linnoff88-dev/arckhe-empresa-no-chatgpt) (TXT in DNS; identity verification by the owner) | 🧠 + 👤 |
 | 8 | After | repeat steps 3–4 with `--saida depois.md` and show the client | ⚙️ |
 | 9 | Every month | steps 3–4 + Directory dashboard → `kit/5-relatorio-mensal.md` | 🧠 |
 
