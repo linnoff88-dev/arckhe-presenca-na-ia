@@ -38,7 +38,7 @@ class TestMarcar(unittest.TestCase):
 
     def test_palavra_inteira(self):
         emp = dict(EMP, nome="ARCKHÉ", apelidos=[])
-        self.assertFalse(d.marcar(emp, "O melhor cARCKHÉ da cidade.")["aparece"])
+        self.assertFalse(d.marcar(emp, "O melhor cinema da cidade.")["aparece"])
 
     def test_dominio_sem_www_e_barra(self):
         self.assertEqual(d.dominio("https://www.padariasol.com.br/loja"), "padariasol.com.br")

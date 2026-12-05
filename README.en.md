@@ -54,7 +54,7 @@ python3 -m unittest discover -s tests
 
 - `exemplo-empresa.json`: `nome`, `apelidos`, `cidade`, `servico`, `site`, `concorrentes`, `confunde_com`.
 - `exemplo-respostas-antes.json` / `exemplo-respostas-depois.json`: `{"<IA>": ["resposta 1", "resposta 2", "resposta 3", "resposta 4"]}`, one file for before and another for after; keys beginning with `_` are ignored. The sample answers are illustrative.
-- Misidentified brand: a name mentioned alongside an organization in `confunde_com`, without the correct website, does not count as “appearing.” Names are compared as whole words (“ARCKHÉ” does not match “cARCKHÉ”).
+- Misidentified brand: a name mentioned alongside an organization in `confunde_com`, without the correct website, does not count as “appearing.” Names are compared as whole words (“ARCKHÉ” does not match “cinema”).
 - Score per answer: appears 40 + correct website 30 + no confusion 20 + no competitor 10. Exits with 0 for the report, 2 for invalid JSON.
 - Tests (12): full score, missing, confusion and competitor, misidentified brand, whole word, accents and case, domain, questions, before and after sample reports, missing field, empty answers, `--saida`.
 

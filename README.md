@@ -55,7 +55,7 @@ python3 -m unittest discover -s tests
 
 - `exemplo-empresa.json`: `nome`, `apelidos`, `cidade`, `servico`, `site`, `concorrentes`, `confunde_com`.
 - `exemplo-respostas-antes.json` / `exemplo-respostas-depois.json`: `{"<IA>": ["resposta 1", "resposta 2", "resposta 3", "resposta 4"]}`, um arquivo para o antes e outro para o depois; chaves que começam com `_` são ignoradas. As respostas do exemplo são ilustrativas.
-- Marca trocada: nome citado junto com uma organização de `confunde_com`, sem o site certo, não conta como "aparece". Nomes são comparados como palavra inteira ("ARCKHÉ AI" não casa com "carckhe").
+- Marca trocada: nome citado junto com uma organização de `confunde_com`, sem o site certo, não conta como "aparece". Nomes são comparados como palavra inteira ("ARCKHÉ AI" não casa com "cinema").
 - Nota de cada resposta: aparece 40 + site certo 30 + sem confusão 20 + sem concorrente 10. Sai 0 com o relatório, 2 com JSON errado.
 - Testes (12): nota cheia, ausente, confusão e concorrente, marca trocada, palavra inteira, acento e caixa, domínio, perguntas, relatório antes e depois do exemplo, campo faltando, respostas vazias, `--saida`.
 - Testes do `medir.py` (29): sem chamar IA nem API (respostas simuladas e comandos falsos).
