@@ -37,7 +37,7 @@ Ver [`PEDIDO-AGENTE.md`](PEDIDO-AGENTE.md). Ele lê os dois kits, monta o diagn�
 | [`kit/4-proposta.md`](kit/4-proposta.md) | modelo de proposta |
 | [`kit/5-relatorio-mensal.md`](kit/5-relatorio-mensal.md) | modelo do relatório de todo mês |
 | [`kit/diagnostico.py`](kit/diagnostico.py) | gera as perguntas e marca as respostas (nota 0–100) |
-| [`https://linnoff88-dev.github.io/arckhe-presenca-na-ia/`](https://linnoff88-dev.github.io/arckhe-presenca-na-ia/) | faz as perguntas sozinho (assinatura ou OpenRouter), guarda o histórico, mostra a curva e os alertas; soma as visitas vindas das IAs |
+| [`https://linnoff88-dev.github.io/arckhe-presenca-na-ia/](https://linnoff88-dev.github.io/arckhe-presenca-na-ia/) | faz as perguntas sozinho (assinatura ou OpenRouter), guarda o histórico, mostra a curva e os alertas; soma as visitas vindas das IAs |
 
 ---
 
@@ -62,7 +62,7 @@ python3 -m unittest discover -s tests
 
 ## Medir sem perguntar à mão
 
-O cliente paga a mensalidade pela curva, não pela foto de um dia. O `https://linnoff88-dev.github.io/arckhe-presenca-na-ia/` junta três medidas:
+O cliente paga a mensalidade pela curva, não pela foto de um dia. O `https://linnoff88-dev.github.io/arckhe-presenca-na-ia/ junta três medidas:
 
 1. **Visitas vindas das IAs** (dado real): exporte do Analytics o CSV de "Origem da sessão" + "Sessões" do mês e rode `python3 https://linnoff88-dev.github.io/arckhe-presenca-na-ia/ visitas origens.csv`. Ele soma ChatGPT (`chatgpt.com`), Perplexity, Gemini, Copilot, Claude, Meta AI, Grok e DeepSeek. Exemplo: `kit/exemplo-origens.csv`.
 2. **Painel da Central de Negócios**: menções e cliques, copiados à mão para o `kit/5-relatorio-mensal.md`.
